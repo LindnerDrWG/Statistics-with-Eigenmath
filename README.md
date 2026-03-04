@@ -1,2 +1,2 @@
 # Statistics-with-Eigenmath
-Statistical concepts are programed using the web-based CAS Eigenmath.
+Statistical concepts are programed using the web-based CAS Eigenmath, always accompanied by short theoretical remarks, mental images and prototypical examples. We treat descriptive statistics from variance to kurtosis, discrete and continuous distributions from binomial to WEIBULL and tests ranging from one sample GAUSS to the FISHER and McNEMAR test. We handle correlation and bootstrap e.g. one way analysis of variance, confidence intervals and jackknife etc.
